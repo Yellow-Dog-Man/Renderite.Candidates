@@ -64,8 +64,7 @@ Anything noteworthy that's not related to the any of the requirements directly s
 - Stencil support, compute shaders, PBR materials, clustered forward lighting, light probes, render-to-texture, video textures, and broad input support are already in the repo.
 
 ## Potential concerns
-- The active graphics APIs are Direct3D 11, Direct3D 12, and Vulkan. There is no Metal backend, and Direct3D 11 is still the Windows default in the SDK files.
-- OpenXR/OpenVR/Oculus/WMR support exists, but the runtime device initialization paths are currently Direct3D 11-gated.
+- There is no Metal backend. However iOS is supported
 - No foveated rendering/VRS path, mesh shader path, Slang integration, blendshape rendering, dedicated motion blur effect, dedicated reflection probe component, or built-in occlusion culling path was found in the repo.
 - Stride is a full game engine, not a small renderer library. A Resonite integration would likely need to adapt or bypass pieces of the ECS, asset, and content systems.
 
