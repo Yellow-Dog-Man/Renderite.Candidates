@@ -75,6 +75,10 @@ Any high profile (or low profile if they're particularly relevant) projects and 
 # Performance
 While it's difficult to gauge the performance before the actual implementation, it's valuable to gather some preliminary performance data to get a good read on how well the renderer might perform.
 
+- Based on various information and testing, Godot's renderer seems to be somewhat faster (sometimes significantly so) with similar content, making this no longer a concern
+    - Some private testing was done by community members
+    - The Basis project ported over to Godot recently 
+
 ## Benchmarks
 Ideally any existing benchmarks that compare rendering content of similar complexity against Unity (built-in rendering pipeline) or even Resonite specifically (if benchmarked by the community).
 
